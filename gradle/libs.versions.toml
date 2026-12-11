@@ -19,7 +19,7 @@ kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serializa
 
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose_multiplatform_vsersion" }
 compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose_multiplatform_vsersion" }
-compose-material3 = { module = "org.jetbrains.compose.material3:material3", version = { strictly = "1.10.0-alpha05" } }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version = { strictly = "1.13.0" } }
 compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose_multiplatform_vsersion" }
 compose-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "compose_multiplatform_vsersion" }
 compose-ui-tooling-preview = { module = "org.jetbrains.compose.ui:ui-tooling-preview", version.ref = "compose_multiplatform_vsersion" }
